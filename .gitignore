@@ -1,0 +1,23 @@
+# Flutter / Dart
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/android/.gradle/
+**/android/local.properties
+**/android/key.properties
+*.jks
+*.keystore
+
+# Backend
+**/node_modules/
+backend/dist/
+backend/uploads/
+backend/.env
+*.tsbuildinfo
+
+# Misc
+*.log
+.DS_Store
+.idea/
+.vscode/
